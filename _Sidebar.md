@@ -1,1 +1,1 @@
-[Database](Database.md)
+[Database](https://github.com/sunyuding/cloud-university/wiki/Database)
