@@ -24,7 +24,7 @@ If you want to be a Cloud/DevOps/Infrastructure/SRE Engineer, study more from th
 
 ## Table of Contents
 
-- [Cloud/DevOps/Infrastructure/SRE University](#clouddevopsinfrastructuresre-university)
+- [Cloud University](#clouddevopsinfrastructuresre-university)
   - [What is it?](#what-is-it)
   - [Table of Contents](#table-of-contents)
   - [- Reference](#reference)
