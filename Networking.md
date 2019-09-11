@@ -40,6 +40,18 @@ S​how off your depth of knowledge and understanding of network theory, like di
     - HTTP Version: HTTP v1.1
     - Response Header
     - Response Body
+### HTTP response status codes
+1. Informational responses (100–199),
+2. Successful responses (200–299),
+    - 200 OK
+3. Redirects (300–399),
+4. Client errors (400–499),
+    - 403 Forbidden
+    - 404 Not Found
+5. and Server errors (500–599).
+    - 503 Service Unavailable
+
+Readmore: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
 
 # MAC addresses
 
